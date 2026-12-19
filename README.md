@@ -1,7 +1,8 @@
 # 🎛️ NES PLAYER by MKLIUKANG1 v.1
 
-![Главный экран](screenshots/main.png)
-![GM BANK](screenshots/gm-bank.png)
+![Главный экран](screenshots/MAIN.png)
+![GM BANK](screenshots/Bank.png)
+![ROM Export](screenshots/ROM.png)
 
 **Чиптюн-плеер, MIDI-конвертер и экспортёр NES/Famicom — прямо в браузере.**
 
