@@ -1,4 +1,4 @@
-# 🎛️ NES PLAYER by MKLIUKANG1 v.1
+# 🎛️ NES PLAYER by MKLIUKANG1 v.4
 
 ![Главный экран](screenshots/MAIN.png)
 ![GM BANK](screenshots/Bank.png)
@@ -107,7 +107,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
 ## 🏷️ Tags
 
 `nes` `famicom` `chiptune` `midi` `nsf` `rom` `2a03` `vrc6` `vrc7` `fds` `mmc5` `namco163` `sunsoft5b` `famistudio` `web-audio` `6502` `chipmusic`
